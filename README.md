@@ -9,6 +9,18 @@ The Social Media Post Performance Analyzer helps users understand how their soci
 
 It provides engagement analysis, interactive dataset filters, visualizations, and AI-generated post ideas to help improve social media content.
 
+
+
+
+
+https://github.com/user-attachments/assets/97fab770-b50b-4df7-9b05-bbfd962deb06
+
+
+
+
+
+
+
 ## Features
 
 - Upload and preview social media datasets in CSV format.
