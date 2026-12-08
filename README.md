@@ -9,18 +9,6 @@ The Social Media Post Performance Analyzer helps users understand how their soci
 
 It provides engagement analysis, interactive dataset filters, visualizations, and AI-generated post ideas to help improve social media content.
 
-
-
-
-
-https://github.com/user-attachments/assets/97fab770-b50b-4df7-9b05-bbfd962deb06
-
-
-
-
-
-
-
 ## Features
 
 - Upload and preview social media datasets in CSV format.
@@ -96,7 +84,7 @@ Supported post types:
 ### 1. Clone the repository
 
 ```bash
-https://github.com/shaheedsyed733-hue/social-media-post-performance-analyzer.git
+git clone https://github.com/shaheedsyed733-hue/social-media-post-performance-analyzer.git
 ```
 
 ### 2. Open the project folder
@@ -115,7 +103,7 @@ pip install -r requirements.txt
 
 Create a `.env` file in the project root directory.
 
-Add your API key:
+Add your own Groq API key:
 
 ```text
 GROQ_API_KEY=your_groq_api_key_here
