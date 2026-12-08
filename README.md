@@ -96,7 +96,7 @@ Supported post types:
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+https://github.com/shaheedsyed733-hue/social-media-post-performance-analyzer.git
 ```
 
 ### 2. Open the project folder
