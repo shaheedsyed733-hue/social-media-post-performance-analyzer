@@ -57,7 +57,7 @@ social-media-post-performance-analyzer/
 
 The application uses a CSV dataset containing social media post information.
 
-The dataset includes:
+### Dataset Columns
 
 - post_id
 - platform
@@ -68,12 +68,14 @@ The dataset includes:
 - comments
 - shares
 
-Supported platforms:
+### Supported Platforms
+
 - Instagram
 - LinkedIn
 - X
 
-Supported post types:
+### Supported Post Types
+
 - Image
 - Video
 - Carousel
@@ -103,7 +105,7 @@ pip install -r requirements.txt
 
 Create a `.env` file in the project root directory.
 
-Add your own Groq API key:
+Add your Groq API key:
 
 ```text
 GROQ_API_KEY=your_groq_api_key_here
@@ -143,7 +145,7 @@ The application is tested with different dataset conditions, including:
 - Invalid or empty datasets.
 - AI response handling.
 
-Refer to `test-log.md` for test cases and results.
+Refer to `test-log.md` for actual test cases and results.
 
 ## Responsible AI
 
@@ -164,5 +166,6 @@ Refer to `test-log.md` for test cases and results.
 
 Developed as part of the T.I.M.E. Placement Training Mini-Project.
 
-**Assignment:** AI-25  
+**Assignment:** AI-25
+
 **Project:** Social Media Post Performance Analyzer
