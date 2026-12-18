@@ -1,31 +1,46 @@
-<<<<<<< HEAD
+# SYED SHAHEED — Generative AI Portfolio
+
+**Course / Batch:** Generative AI Module — AI-25  
+**GitHub:** [shaheedsyed733-hue](https://github.com/shaheedsyed733-hue)
+
+## Portfolio
+
+- [Five prompt templates](1-prompt-templates/)
+- [AI coding work and bug fix](2-ai-coding/)
+- [AI productivity samples](3-productivity/)
+- [Individual AI mini-project](4-ai-mini-project/)
+- [Reflection](5-reflection.md)
+
+## Skills Learned
+
+- Designing weak-to-strong prompts with explicit output requirements.
+- Using Pandas for data cleaning, filtering, grouping, and engagement metrics.
+- Building a Streamlit dashboard and visualizing data with Plotly.
+- Integrating a Groq generative-AI API with validation and error handling.
+- Testing AI-assisted features with normal, edge-case, and invalid inputs.
+- Measuring prompt improvement and documenting results honestly.
+- Applying responsible-AI checks for privacy, hallucinations, and data validation.
 
 # Social Media Post Performance Analyzer
 
-An AI-powered web application that analyzes social media post performance using Python, Streamlit, Pandas, and Groq API.
+An AI-powered web application that analyzes social media post performance using Python, Streamlit, Pandas, Plotly, and the Groq API.
 
-## Project Overview
+## Problem
 
-The Social Media Post Performance Analyzer helps users understand how their social media posts perform across Instagram, LinkedIn, and X.
-
-It provides engagement analysis, interactive dataset filters, visualizations, and AI-generated post ideas to help improve social media content.
+Users need a quick, repeatable way to identify high-performing social-media posts and discover suitable post ideas without manually comparing large CSV datasets.
 
 ## Features
 
 - Upload and preview social media datasets in CSV format.
-- Validate uploaded datasets and required columns.
-- Calculate engagement scores using Pandas.
-- Identify the best-performing posting day and time.
-- Search posts using Post ID and caption.
-- Filter data by platform, post type, date, day, and other columns.
-- Filter likes, comments, shares, engagement score, and hour.
-- Visualize post performance using interactive charts.
-- Identify top 10 performing posts.
-- Use Groq AI to analyze caption patterns.
-- Generate 5 AI-powered social media post ideas.
-- Display generated post ideas with copy-caption options.
+- Validate required columns and invalid or empty data.
+- Search and filter by post ID, caption, platform, post type, date, day, hour, and engagement values.
+- Calculate likes, comments, shares, and engagement scores.
+- Identify top posts and the best posting day and time.
+- Display interactive performance charts.
+- Analyze top-post caption patterns with Groq AI.
+- Generate exactly five AI-powered post ideas with strict JSON validation.
 
-## Technologies Used
+## Technologies
 
 - Python
 - Streamlit
@@ -37,306 +52,72 @@ It provides engagement analysis, interactive dataset filters, visualizations, an
 ## Project Structure
 
 ```text
-social-media-post-performance-analyzer/
-│
 ├── app.py
+├── ai_json_utils.py
+├── run.py
 ├── requirements.txt
-├── README.md
-├── .env.example
-├── .gitignore
-├── test-log.md
-│
+├── test_ai_json_utils.py
 ├── data/
-│   └── social_posts.csv
-│
-└── Prompts/
-    ├── analysis_prompt.txt
-    └── idea_generation_prompt.txt
+│   ├── social_posts.csv
+│   └── generate_dataset.py
+├── prompts/
+│   ├── analysis_prompt.txt
+│   └── idea_generation_prompt.txt
+├── 1-prompt-templates/
+├── 2-ai-coding/
+├── 3-productivity/
+├── 4-ai-mini-project/
+└── 5-reflection.md
 ```
 
-## Dataset Details
+## Installation
 
-The application uses a CSV dataset containing social media post information.
-
-The dataset includes:
-
-- post_id
-- platform
-- post_type
-- posted_at
-- caption
-- likes
-- comments
-- shares
-
-Supported platforms:
-- Instagram
-- LinkedIn
-- X
-
-Supported post types:
-- Image
-- Video
-- Carousel
-- Text
-
-## Installation and Setup
-
-### 1. Clone the repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-### 2. Open the project folder
-
-```bash
-cd social-media-post-performance-analyzer
-```
-
-### 3. Install dependencies
-
-```bash
+```powershell
 pip install -r requirements.txt
 ```
 
-### 4. Configure the Groq API key
-
-Create a `.env` file in the project root directory.
-
-Add your API key:
+Create a `.env` file and add:
 
 ```text
 GROQ_API_KEY=your_groq_api_key_here
 ```
 
-Never upload your actual API key to GitHub.
+Never upload a real API key to GitHub.
 
-### 5. Run the application
+## Run
 
-```bash
+```powershell
+python run.py
+```
+
+Or:
+
+```powershell
 streamlit run app.py
 ```
 
-The application will open in your web browser.
-
 ## AI Workflow
 
-The application uses the Groq API for AI-powered features.
-
-1. Pandas identifies the top 10 performing posts.
-2. Relevant caption information is sent to the Groq model.
-3. AI analyzes caption patterns such as length, hashtags, and questions.
-4. AI generates five new post ideas based on the identified patterns.
-5. The best posting time is determined using Pandas and checked against the AI response.
-
-**AI Model:** openai/gpt-oss-120b
+1. Pandas identifies the top 10 posts and computes the best posting slot.
+2. Relevant post fields are sent to the Groq model.
+3. The analysis prompt identifies caption and engagement patterns.
+4. The idea prompt generates five original post ideas.
+5. The app validates exactly five ideas and the pandas-computed best time.
 
 ## Testing
 
-The application is tested with different dataset conditions, including:
+The app is tested with valid, empty, missing-column, zero-engagement, emoji-caption, invalid-date, filter, and AI-response cases. Results are recorded in [4-ai-mini-project/test-log.md](4-ai-mini-project/test-log.md).
 
-- Normal social media posts.
-- Zero engagement values.
-- Emoji-only captions.
-- Different platforms and post types.
-- Search and filter combinations.
-- Invalid or empty datasets.
-- AI response handling.
+The JSON bug fix has focused unit tests:
 
-Refer to `test-log.md` for test cases and results.
+```powershell
+python -m unittest test_ai_json_utils.py
+```
 
 ## Responsible AI
 
-- API keys are stored locally and are not included in the repository.
-- Only necessary post information is shared with the AI model.
-- AI-generated suggestions are intended as recommendations.
-- Dataset calculations and engagement metrics are handled using Pandas.
-
-## Future Improvements
-
-- Add more social media platforms.
-- Support larger datasets.
-- Improve AI-generated content recommendations.
-- Add downloadable analysis reports.
-- Enhance dashboard visualizations.
-
-## Author
-
-Developed as part of the T.I.M.E. Placement Training Mini-Project.
-
-**Assignment:** AI-25  
-**Project:** Social Media Post Performance Analyzer
-=======
-
-# Social Media Post Performance Analyzer
-
-An AI-powered web application that analyzes social media post performance using Python, Streamlit, Pandas, and Groq API.
-
-## Project Overview
-
-The Social Media Post Performance Analyzer helps users understand how their social media posts perform across Instagram, LinkedIn, and X.
-
-It provides engagement analysis, interactive dataset filters, visualizations, and AI-generated post ideas to help improve social media content.
-
-## Features
-
-- Upload and preview social media datasets in CSV format.
-- Validate uploaded datasets and required columns.
-- Calculate engagement scores using Pandas.
-- Identify the best-performing posting day and time.
-- Search posts using Post ID and caption.
-- Filter data by platform, post type, date, day, and other columns.
-- Filter likes, comments, shares, engagement score, and hour.
-- Visualize post performance using interactive charts.
-- Identify top 10 performing posts.
-- Use Groq AI to analyze caption patterns.
-- Generate 5 AI-powered social media post ideas.
-- Display generated post ideas with copy-caption options.
-
-## Technologies Used
-
-- Python
-- Streamlit
-- Pandas
-- Plotly
-- Groq API
-- python-dotenv
-
-## Project Structure
-
-```text
-social-media-post-performance-analyzer/
-│
-├── app.py
-├── requirements.txt
-├── README.md
-├── .env.example
-├── .gitignore
-├── test-log.md
-│
-├── data/
-│   └── social_posts.csv
-│
-└── Prompts/
-    ├── analysis_prompt.txt
-    └── idea_generation_prompt.txt
-```
-
-## Dataset Details
-
-The application uses a CSV dataset containing social media post information.
-
-### Dataset Columns
-
-- post_id
-- platform
-- post_type
-- posted_at
-- caption
-- likes
-- comments
-- shares
-
-### Supported Platforms
-
-- Instagram
-- LinkedIn
-- X
-
-### Supported Post Types
-
-- Image
-- Video
-- Carousel
-- Text
-
-## Installation and Setup
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/shaheedsyed733-hue/social-media-post-performance-analyzer.git
-```
-
-### 2. Open the project folder
-
-```bash
-cd social-media-post-performance-analyzer
-```
-
-### 3. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Configure the Groq API key
-
-Create a `.env` file in the project root directory.
-
-Add your Groq API key:
-
-```text
-GROQ_API_KEY=your_groq_api_key_here
-```
-
-Never upload your actual API key to GitHub.
-
-### 5. Run the application
-
-```bash
-streamlit run app.py
-```
-
-The application will open in your web browser.
-
-## AI Workflow
-
-The application uses the Groq API for AI-powered features.
-
-1. Pandas identifies the top 10 performing posts.
-2. Relevant caption information is sent to the Groq model.
-3. AI analyzes caption patterns such as length, hashtags, and questions.
-4. AI generates five new post ideas based on the identified patterns.
-5. The best posting time is determined using Pandas and checked against the AI response.
-
-**AI Model:** openai/gpt-oss-120b
-
-## Testing
-
-The application is tested with different dataset conditions, including:
-
-- Normal social media posts.
-- Zero engagement values.
-- Emoji-only captions.
-- Different platforms and post types.
-- Search and filter combinations.
-- Invalid or empty datasets.
-- AI response handling.
-
-Refer to `test-log.md` for actual test cases and results.
-
-## Responsible AI
-
-- API keys are stored locally and are not included in the repository.
-- Only necessary post information is shared with the AI model.
-- AI-generated suggestions are intended as recommendations.
-- Dataset calculations and engagement metrics are handled using Pandas.
-
-## Future Improvements
-
-- Add more social media platforms.
-- Support larger datasets.
-- Improve AI-generated content recommendations.
-- Add downloadable analysis reports.
-- Enhance dashboard visualizations.
-
-## Author
-
-Developed as part of the T.I.M.E. Placement Training Mini-Project.
-
-**Assignment:** AI-25
-
-**Project:** Social Media Post Performance Analyzer
->>>>>>> origin/main
+- API keys remain local.
+- Only necessary top-post fields are sent to the AI.
+- Pandas performs the measured engagement and posting-time calculations.
+- AI output is treated as a suggestion and is structurally validated.
+- Users should verify generated captions before publishing.
